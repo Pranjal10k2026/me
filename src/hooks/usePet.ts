@@ -221,9 +221,9 @@ const drawGreeting = () => {
       if (state === "running" && facingLeft) ctx.scale(-1, 1);
       ctx.drawImage(image, f.x, f.y, width, height, -SIZE / 2, -SIZE / 2, SIZE, SIZE);
       ctx.restore();
-      if (now < greetingEndsAt) {
-      drawGreeting();
-    }
+      if (false && now < greetingEndsAt) {
+  drawGreeting();
+}
 
       raf = requestAnimationFrame((n) => tick(n, now));
     };
